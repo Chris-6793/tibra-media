@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tibra Media | Creative Production & Digital Storytelling</title>
+  <title>Tibra Media | Livestreaming, Video Production & Social Media</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-neutral-950 text-neutral-100 font-sans antialiased">
 
   <!-- Navigation -->
-  <header class="sticky top-0 z-50 bg-neutral-950/85 backdrop-blur border-b border-neutral-800">
+  <header class="sticky top-0 z-50 bg-neutral-950/90 backdrop-blur border-b border-neutral-800">
     <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
       <a href="#" class="text-xl font-bold tracking-wider uppercase text-white">
         Tibra<span class="text-amber-500">_</span>Media
@@ -17,11 +17,29 @@
       <nav class="hidden md:flex space-x-8 text-sm text-neutral-300">
         <a href="#services" class="hover:text-amber-400 transition">Services</a>
         <a href="#work" class="hover:text-amber-400 transition">Portfolio</a>
-        <a href="#about" class="hover:text-amber-400 transition">About</a>
+        <a href="#packages" class="hover:text-amber-400 transition">Packages</a>
         <a href="#contact" class="hover:text-amber-400 transition">Contact</a>
       </nav>
-      <a href="#contact" class="bg-amber-500 hover:bg-amber-400 text-neutral-950 font-semibold text-sm px-4 py-2 rounded-lg transition">
-        Start a Project
+      <div class="hidden md:block">
+        <a href="https://wa.me/254768350943?text=Hello%20Tibra%20Media!%20I%27d%20like%20to%20book%20your%20services." target="_blank" class="bg-amber-500 hover:bg-amber-400 text-neutral-950 font-semibold text-sm px-4 py-2 rounded-lg transition">
+          Book via WhatsApp
+        </a>
+      </div>
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" class="md:hidden text-neutral-300 hover:text-white focus:outline-none" aria-label="Toggle Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-3 border-t border-neutral-800 bg-neutral-950 text-sm">
+      <a href="#services" class="block pt-3 text-neutral-300 hover:text-amber-400">Services</a>
+      <a href="#work" class="block text-neutral-300 hover:text-amber-400">Portfolio</a>
+      <a href="#packages" class="block text-neutral-300 hover:text-amber-400">Packages</a>
+      <a href="#contact" class="block text-neutral-300 hover:text-amber-400">Contact</a>
+      <a href="https://wa.me/254768350943?text=Hello%20Tibra%20Media!%20I%27d%20like%20to%20book%20your%20services." target="_blank" class="inline-block mt-2 bg-amber-500 text-neutral-950 font-semibold px-4 py-2 rounded-lg">
+        Book via WhatsApp
       </a>
     </div>
   </header>
@@ -29,20 +47,28 @@
   <!-- Hero Section -->
   <section class="max-w-6xl mx-auto px-6 py-24 md:py-32 text-center">
     <p class="text-amber-400 text-xs font-semibold uppercase tracking-widest mb-4">
-      Creative Media &bull; Production &bull; Brand Growth
+      Livestreaming &bull; Video Production &bull; Social Media Management
     </p>
     <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white max-w-3xl mx-auto leading-tight">
-      Visual stories that make your brand impossible to ignore.
+      Broadcast live. Produce bold. Grow your brand online.
     </h1>
     <p class="mt-6 text-neutral-400 text-lg max-w-2xl mx-auto">
-      Tibra Media crafts high-impact video production, photography, and digital campaigns built to capture attention and convert audiences.
+      Tibra Media delivers crystal-clear multi-camera livestreaming, high-impact video production, and strategic social media management for events, creators, and brands across Kenya.
     </p>
     <div class="mt-10 flex flex-wrap justify-center gap-4">
-      <a href="#contact" class="bg-amber-500 hover:bg-amber-400 text-neutral-950 font-semibold px-6 py-3 rounded-lg transition">
-        Book a Discovery Call
+      <a href="https://wa.me/254768350943?text=Hello%20Tibra%20Media!%20I%27d%20like%20to%20book%20your%20media%20services." target="_blank" class="bg-amber-500 hover:bg-amber-400 text-neutral-950 font-semibold px-6 py-3 rounded-lg transition">
+        Chat on WhatsApp
       </a>
-      <a href="#work" class="border border-neutral-700 hover:border-neutral-500 text-white font-medium px-6 py-3 rounded-lg transition">
-        View Our Work
+      <a href="#packages" class="border border-neutral-700 hover:border-neutral-500 text-white font-medium px-6 py-3 rounded-lg transition">
+        View Packages
+      </a>
+    </div>
+    <div class="mt-10 flex justify-center gap-6 text-sm text-neutral-400">
+      <a href="https://www.tiktok.com/@tibra_media" target="_blank" class="hover:text-amber-400 transition">
+        TikTok (@tibra_media) &nearr;
+      </a>
+      <a href="https://www.instagram.com/ibra_chris254/" target="_blank" class="hover:text-amber-400 transition">
+        Instagram (@ibra_chris254) &nearr;
       </a>
     </div>
   </section>
@@ -50,111 +76,203 @@
   <!-- Services Section -->
   <section id="services" class="max-w-6xl mx-auto px-6 py-20 border-t border-neutral-900">
     <div class="mb-12">
-      <h2 class="text-3xl font-bold text-white">What we do</we share fun and content to make your day fun>
-      <p class="text-neutral-400 mt-2">End-to-end media production tailored for modern brands and creators.</brand ambassadors>
+      <h2 class="text-3xl font-bold text-white">Our Core Services</h2>
+      <p class="text-neutral-400 mt-2">Professional production and digital growth solutions tailored to your goals.</p>
     </div>
     <div class="grid md:grid-cols-3 gap-8">
-      <div class="bg-neutral-900/70 border border-neutral-800 p-8 rounded-2xl">
-        <div class="text-amber-400 font-bold text-sm mb-3">01</div>
+      <div class="bg-neutral-900/70 border border-neutral-800 hover:border-amber-500/50 transition p-8 rounded-2xl">
+        <div class="text-amber-400 font-bold text-sm mb-3">01 / LIVE BROADCAST</div>
+        <h3 class="text-xl font-semibold text-white mb-3">Livestreaming</h3>
+        <p class="text-neutral-400 text-sm leading-relaxed">
+          Multi-camera HD livestreaming for conferences, weddings, church services, concerts, and corporate events straight to YouTube, Facebook, TikTok, or Instagram.
+        </p>
+      </div>
+      <div class="bg-neutral-900/70 border border-neutral-800 hover:border-amber-500/50 transition p-8 rounded-2xl">
+        <div class="text-amber-400 font-bold text-sm mb-3">02 / VISUAL STORYTELLING</div>
         <h3 class="text-xl font-semibold text-white mb-3">Video Production</h3>
         <p class="text-neutral-400 text-sm leading-relaxed">
-          Commercials, brand documentaries, event coverage, and short-form social reels shot and edited in crisp 4K.
+          Commercials, event recaps, brand documentaries, music videos, and viral short-form reels filmed and edited in crisp HD/4K.
         </p>
       </div>
-      <div class="bg-neutral-900/70 border border-neutral-800 p-8 rounded-2xl">
-        <div class="text-amber-400 font-bold text-sm mb-3">02</div>
-        <h3 class="text-xl font-semibold text-white mb-3">Commercial Photography</h3>
+      <div class="bg-neutral-900/70 border border-neutral-800 hover:border-amber-500/50 transition p-8 rounded-2xl">
+        <div class="text-amber-400 font-bold text-sm mb-3">03 / AUDIENCE GROWTH</div>
+        <h3 class="text-xl font-semibold text-white mb-3">Social Media Management</h3>
         <p class="text-neutral-400 text-sm leading-relaxed">
-          Product shoots, corporate portraits, and lifestyle campaigns engineered to elevate your visual identity.
-        </p>
-      </div>
-      <div class="bg-neutral-900/70 border border-neutral-800 p-8 rounded-2xl">
-        <div class="text-amber-400 font-bold text-sm mb-3">03</div>
-        <h3 class="text-xl font-semibold text-white mb-3">Digital Strategy &amp; Design</h3>
-        <p class="text-neutral-400 text-sm leading-relaxed">
-          Social media management, brand kits, and content systems that turn passive scrollers into loyal clients.
+          Consistent content creation, TikTok &amp; Instagram page management, trend strategy, and audience engagement that turns views into paying clients.
         </p>
       </div>
     </div>
   </section>
 
-  <!-- Featured Work Section -->
+  <!-- Portfolio Section (Uses work1.jpg, work2.jpg, work3.jpg) -->
   <section id="work" class="max-w-6xl mx-auto px-6 py-20 border-t border-neutral-900">
-    <div class="mb-12">
-      <h2 class="text-3xl font-bold text-white">Selected Projects</h2>
-      <p class="text-neutral-400 mt-2">A glimpse into recent productions by Tibra Media.</p>
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+      <div>
+        <h2 class="text-3xl font-bold text-white">Recent Work &amp; Setups</h2>
+        <p class="text-neutral-400 mt-2">Real productions, live event setups, and content campaigns by Tibra Media.</p>
+      </div>
+      <a href="https://www.tiktok.com/@tibra_media" target="_blank" class="text-amber-400 hover:text-amber-300 text-sm font-semibold">
+        Watch Video Reels on TikTok &rarr;
+      </a>
     </div>
-    <div class="grid md:grid-cols-2 gap-8">
-      <div class="group bg-neutral-900 border border-neutral-800 rounded-2xl overflow-hidden">
-        <div class="h-56 bg-gradient-to-br from-amber-500/20 via-neutral-900 to-neutral-800 flex items-center justify-center">
-          <span class="text-neutral-400 text-sm uppercase tracking-widest">[ Showreel / Campaign Preview ]</span>
-        </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-neutral-900 border border-neutral-800 rounded-2xl overflow-hidden">
+        <img src="work1.jpg" alt="Tibra Media Livestreaming Setup" class="w-full h-56 object-cover bg-neutral-800" />
         <div class="p-6">
-          <span class="text-xs text-amber-400 uppercase font-semibold">Brand Film</span>
-          <h3 class="text-xl font-bold text-white mt-1">Urban Coffee Roasters Launch</h3>
-          <p class="text-neutral-400 text-sm mt-2">Full commercial launch film and 12 social cutdowns generating 150K+ organic views.</p>
+          <span class="text-xs text-amber-400 uppercase font-semibold">Livestreaming</span>
+          <h3 class="text-lg font-bold text-white mt-1">Multi-Cam Event Broadcast</h3>
+          <p class="text-neutral-400 text-sm mt-2">Clean audio mixing, live graphics, and uninterrupted streaming to YouTube &amp; Facebook.</p>
         </div>
       </div>
-      <div class="group bg-neutral-900 border border-neutral-800 rounded-2xl overflow-hidden">
-        <div class="h-56 bg-gradient-to-br from-neutral-800 via-neutral-900 to-amber-500/20 flex items-center justify-center">
-          <span class="text-neutral-400 text-sm uppercase tracking-widest">[ Event / Photography Preview ]</span>
-        </div>
+      <div class="bg-neutral-900 border border-neutral-800 rounded-2xl overflow-hidden">
+        <img src="work2.jpg" alt="Tibra Media Video Production" class="w-full h-56 object-cover bg-neutral-800" />
         <div class="p-6">
-          <span class="text-xs text-amber-400 uppercase font-semibold">Event Coverage</span>
-          <h3 class="text-xl font-bold text-white mt-1">Tech Summit East Africa</h3>
-          <p class="text-neutral-400 text-sm mt-2">Multi-camera keynote production, same-day highlight reels, and speaker portrait gallery.</p>
+          <span class="text-xs text-amber-400 uppercase font-semibold">Video Production</span>
+          <h3 class="text-lg font-bold text-white mt-1">Brand Promo &amp; Event Highlights</h3>
+          <p class="text-neutral-400 text-sm mt-2">Dynamic cinema-grade cuts and fast turnaround edits optimized for social and web.</p>
+        </div>
+      </div>
+      <div class="bg-neutral-900 border border-neutral-800 rounded-2xl overflow-hidden">
+        <img src="work3.jpg" alt="Tibra Media Social Media Campaign" class="w-full h-56 object-cover bg-neutral-800" />
+        <div class="p-6">
+          <span class="text-xs text-amber-400 uppercase font-semibold">Social Media</span>
+          <h3 class="text-lg font-bold text-white mt-1">TikTok &amp; Instagram Growth</h3>
+          <p class="text-neutral-400 text-sm mt-2">Monthly content production, posting schedules, and viral short-form storytelling.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- About Section -->
-  <section id="about" class="max-w-6xl mx-auto px-6 py-20 border-t border-neutral-900">
-    <div class="bg-neutral-900/60 border border-neutral-800 rounded-2xl p-8 md:p-12 md:flex items-center justify-between gap-12">
-      <div class="max-w-2xl">
-        <h2 class="text-3xl font-bold text-white">Built for Bold Brands</h2>
-        <p class="text-neutral-400 mt-4 leading-relaxed">
-          At Tibra Media, we combine cinema-grade production with data-backed digital strategy. Whether launching a new product or scaling your online presence, we handle every frame from concept to final cut.
-        </p>
+  <!-- Packages Section -->
+  <section id="packages" class="max-w-6xl mx-auto px-6 py-20 border-t border-neutral-900">
+    <div class="mb-12 text-center max-w-2xl mx-auto">
+      <h2 class="text-3xl font-bold text-white">Service Packages</h2>
+      <p class="text-neutral-400 mt-2">Flexible packages tailored to your event size or monthly content needs. Message us for a custom quote.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Package 1 -->
+      <div class="bg-neutral-900/70 border border-neutral-800 p-8 rounded-2xl flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Event Coverage</span>
+          <h3 class="text-2xl font-bold text-white mt-2">Live Broadcast</h3>
+          <p class="text-neutral-400 text-sm mt-2">Ideal for weddings, funerals, church events, and conferences.</p>
+          <ul class="mt-6 space-y-3 text-sm text-neutral-300">
+            <li>&check; Multi-camera HD livestreaming</li>
+            <li>&check; Stream to YouTube, FB, or TikTok</li>
+            <li>&check; Direct soundboard audio feed</li>
+            <li>&check; Full recording delivered after event</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/254768350943?text=Hello%20Tibra%20Media!%20Please%20share%20rates%20for%20the%20Live%20Broadcast%20package." target="_blank" class="mt-8 block text-center border border-amber-500 text-amber-400 hover:bg-amber-500 hover:text-neutral-950 font-semibold py-2.5 rounded-lg transition">
+          Get Livestream Quote
+        </a>
       </div>
-      <div class="mt-8 md:mt-0 shrink-0 grid grid-cols-2 gap-6 text-center">
-        <div class="bg-neutral-950 border border-neutral-800 p-4 rounded-xl">
-          <div class="text-2xl font-bold text-amber-400">50+</div>
-          <div class="text-xs text-neutral-400 mt-1">Projects Delivered</div>
+      <!-- Package 2 -->
+      <div class="bg-neutral-900 border-2 border-amber-500 p-8 rounded-2xl flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider bg-amber-500 text-neutral-950 px-2.5 py-0.5 rounded">Most Popular</span>
+          <h3 class="text-2xl font-bold text-white mt-3">Brand Growth Retainer</h3>
+          <p class="text-neutral-400 text-sm mt-2">Complete monthly video production + social media management.</p>
+          <ul class="mt-6 space-y-3 text-sm text-neutral-300">
+            <li>&check; Monthly on-location shoot days</li>
+            <li>&check; 12–20 edited TikToks / IG Reels</li>
+            <li>&check; Full TikTok &amp; Instagram management</li>
+            <li>&check; Content scripting &amp; trend strategy</li>
+          </ul>
         </div>
-        <div class="bg-neutral-950 border border-neutral-800 p-4 rounded-xl">
-          <div class="text-2xl font-bold text-amber-400">100%</div>
-          <div class="text-xs text-neutral-400 mt-1">Client Focus</div>
+        <a href="https://wa.me/254768350943?text=Hello%20Tibra%20Media!%20I%27m%20interested%20in%20the%20Brand%20Growth%20Retainer." target="_blank" class="mt-8 block text-center bg-amber-500 hover:bg-amber-400 text-neutral-950 font-semibold py-2.5 rounded-lg transition">
+          Book Monthly Package
+        </a>
+      </div>
+      <!-- Package 3 -->
+      <div class="bg-neutral-900/70 border border-neutral-800 p-8 rounded-2xl flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-400">One-Off Shoot</span>
+          <h3 class="text-2xl font-bold text-white mt-2">Commercial &amp; Recap</h3>
+          <p class="text-neutral-400 text-sm mt-2">High-impact promo video or highlight film for launches and events.</p>
+          <ul class="mt-6 space-y-3 text-sm text-neutral-300">
+            <li>&check; Full-day or half-day filming</li>
+            <li>&check; 1 main promotional / recap video</li>
+            <li>&check; 3 vertical cutdowns for social media</li>
+            <li>&check; Color grading &amp; sound design</li>
+          </ul>
         </div>
+        <a href="https://wa.me/254768350943?text=Hello%20Tibra%20Media!%20I%27d%20like%20a%20quote%20for%20a%20Video%20Production%20shoot." target="_blank" class="mt-8 block text-center border border-amber-500 text-amber-400 hover:bg-amber-500 hover:text-neutral-950 font-semibold py-2.5 rounded-lg transition">
+          Get Shoot Quote
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="max-w-3xl mx-auto px-6 py-20 border-t border-neutral-900 text-center">
-    <h2 class="text-3xl font-bold text-white">Let's Create Something Great</h2>
-    <p class="text-neutral-400 mt-3">Ready to elevate your brand's visuals? Reach out directly or send a project brief.</p>
-    <div class="mt-8 flex flex-wrap justify-center gap-4">
-      <a href="mailto:hello@tibramedia.com" class="bg-amber-500 hover:bg-amber-400 text-neutral-950 font-semibold px-6 py-3 rounded-lg transition">
-        Email: christianonjogu@gmail.com
-      </a>
-      <a href="https://wa.me/254768350943" target="_blank" class="border border-neutral-700 hover:border-amber-400 text-white font-medium px-6 py-3 rounded-lg transition">
-        Chat on WhatsApp
-      </a>
+  <!-- Contact & Booking Section -->
+  <section id="contact" class="max-w-4xl mx-auto px-6 py-20 border-t border-neutral-900">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-white">Book Tibra Media</h2>
+      <p class="text-neutral-400 mt-3">Message us directly on WhatsApp, email us, or submit your project details below.</p>
+      <div class="mt-6 flex flex-wrap justify-center gap-4">
+        <a href="https://wa.me/254768350943?text=Hello%20Tibra%20Media!%20I%27d%20like%20to%20inquire%20about%20your%20services." target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-6 py-3 rounded-lg transition">
+          WhatsApp: +254 768 350 943
+        </a>
+        <a href="mailto:ibratiktok254@gmail.com" class="bg-neutral-800 hover:bg-neutral-700 text-white font-medium px-6 py-3 rounded-lg transition">
+          ibratiktok254@gmail.com
+        </a>
+      </div>
     </div>
+
+    <!-- Direct Email Form -->
+    <form action="https://formsubmit.co/ibratiktok254@gmail.com" method="POST" class="bg-neutral-900/70 border border-neutral-800 p-8 rounded-2xl space-y-5">
+      <input type="hidden" name="_subject" value="New Project Inquiry - Tibra Media Website">
+      <input type="hidden" name="_captcha" value="false">
+      <div class="grid md:grid-cols-2 gap-5">
+        <div>
+          <label class="block text-xs uppercase tracking-wider text-neutral-400 mb-2">Your Name</label>
+          <input type="text" name="name" required placeholder="Enter your name" class="w-full bg-neutral-950 border border-neutral-800 focus:border-amber-500 rounded-lg px-4 py-3 text-white text-sm outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs uppercase tracking-wider text-neutral-400 mb-2">Phone / WhatsApp</label>
+          <input type="text" name="phone" required placeholder="+254 7XX XXX XXX" class="w-full bg-neutral-950 border border-neutral-800 focus:border-amber-500 rounded-lg px-4 py-3 text-white text-sm outline-none" />
+        </div>
+      </div>
+      <div>
+        <label class="block text-xs uppercase tracking-wider text-neutral-400 mb-2">Service Needed</label>
+        <select name="service" class="w-full bg-neutral-950 border border-neutral-800 focus:border-amber-500 rounded-lg px-4 py-3 text-white text-sm outline-none">
+          <option value="Livestreaming">Livestreaming</option>
+          <option value="Video Production">Video Production</option>
+          <option value="Social Media Management">Social Media Management</option>
+          <option value="Brand Growth Retainer">Brand Growth Retainer (Full Package)</option>
+        </select>
+      </div>
+      <div>
+        <label class="block text-xs uppercase tracking-wider text-neutral-400 mb-2">Project / Event Details</label>
+        <textarea name="message" rows="4" required placeholder="Tell us about your event date, location, or brand goals..." class="w-full bg-neutral-950 border border-neutral-800 focus:border-amber-500 rounded-lg px-4 py-3 text-white text-sm outline-none"></textarea>
+      </div>
+      <button type="submit" class="w-full bg-amber-500 hover:bg-amber-400 text-neutral-950 font-bold py-3.5 rounded-lg transition">
+        Send Inquiry
+      </button>
+    </form>
   </section>
 
   <!-- Footer -->
-  <footer class="border-t border-neutral-900 py-8 text-center text-sm text-neutral-500">
-    &copy; 2026 Tibra Media. All rights reserved.
+  <footer class="border-t border-neutral-900 py-10 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-neutral-500">
+      <div>&copy; 2026 Tibra Media. All rights reserved.</div>
+      <div class="flex gap-6">
+        <a href="https://www.tiktok.com/@tibra_media" target="_blank" class="hover:text-amber-400 transition">TikTok</a>
+        <a href="https://www.instagram.com/ibra_chris254/" target="_blank" class="hover:text-amber-400 transition">Instagram</a>
+        <a href="https://wa.me/254768350943" target="_blank" class="hover:text-amber-400 transition">WhatsApp</a>
+        <a href="mailto:ibratiktok254@gmail.com" class="hover:text-amber-400 transition">Email</a>
+      </div>
+    </div>
   </footer>
 
+  <!-- Mobile Menu Script -->
+  <script>
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  </script>
+
 </body>
-</html><div class="bg-neutral-900/70 border border-neutral-800 p-8 rounded-2xl">
-        <div class="text-amber-400 font-bold text-sm mb-3">01</div>
-        <h3 class="text-xl font-semibold text-white mb-3">we connect your brand to the society</h3>
-        <p class="text-neutral-400 text-sm leading-relaxed">
-          we offer job advertisement
-we make your day
-        </p>
-      </div>
+</html>
